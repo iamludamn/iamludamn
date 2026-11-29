@@ -1,6 +1,6 @@
 # Ludamn
 
-I build personal AI agents and tools that make working with them easier.
+Love cute software. Trying to build some.
 
 [X / @ludamn513](https://x.com/ludamn513)
 
